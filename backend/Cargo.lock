@@ -92,6 +92,7 @@ dependencies = [
  "sqlx",
  "tokio",
  "tower-http",
+ "tracing",
 ]
 
 [[package]]
